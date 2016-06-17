@@ -1,5 +1,5 @@
 Welcome to the hypergraphs-matching wiki!
-# Instalación de pycuda para paralelizacioón con python.
+# Instalación de pycuda para paralelización con python.
 
 primero se debe descargar el paquete 
 
