@@ -2,10 +2,9 @@
 
 ## Actualice el sistema 
 `sudo apt-get update`
+
 `sudo apt-get upgrade`
 
-
-sudo apt-get upgrade
 ## Paquetes que deben ir instalados antes empezar con el proceso de OpenCV.
 * GCC 4.4.x or later
 * CMake 2.6 or higher
