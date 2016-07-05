@@ -44,6 +44,7 @@
 ###  Entrar a la carpeta temporal release y  haga lo siguiente:
 
 `make -gui ..`
+
 `sudo make install`
 
 ### Ahora que ya tiene configurado OpenCV,primero abra el siguiente archivo: 
